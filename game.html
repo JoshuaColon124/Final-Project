@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Try Hoop Central's basketball shot-timing game.">
+    <title>Hoop Central | Beat the Buzzer</title>
+    <link rel="stylesheet" href="final.css">
+    <script src="game.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="hoopcentral.html" aria-label="Hoop Central home">Hoop Central</a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="hoopcentral.html">Home</a>
+            <a href="lineup.html">NBA Leaders</a>
+            <a href="players.html">Players</a>
+            <a href="shots.html">Shot Analysis</a>
+            <a href="compare.html">Compare</a>
+            <a href="game.html" aria-current="page">Game</a>
+            <a href="schedule.html">Schedule</a>
+        </nav>
+    </header>
+    <main class="page-content">
+        <p class="eyebrow">Basketball timing challenge · 10 shots</p>
+        <h1>Beat the Buzzer</h1>
+        <p class="intro">Click Shoot when the marker reaches the green zone. How many can you make out of 10?</p>
+
+        <section class="simple-game" aria-label="Basketball shot timing game">
+            <div class="simple-score">
+                <p><strong id="makes">0</strong><span>Makes</span></p>
+                <p><strong id="shots">0 / 10</strong><span>Shots</span></p>
+                <p><strong id="accuracy">0%</strong><span>Accuracy</span></p>
+            </div>
+            <div class="meter-wrap">
+                <div class="shot-meter" id="shot-meter" aria-label="Moving shot meter">
+                    <span class="shot-target" id="shot-target"></span>
+                    <span class="shot-marker" id="shot-marker"></span>
+                </div>
+            </div>
+            <div class="simple-game-actions">
+                <button class="button" id="shoot-button" type="button">Shoot</button>
+                <button class="button button-light" id="replay-button" type="button" hidden>Play again</button>
+            </div>
+            <p class="simple-game-message" id="game-message" role="status" aria-live="polite">
+                Ready? Time your click for the green zone.
+            </p>
+        </section>
+    </main>
+    <footer class="site-footer"><p>&copy; 2026 Hoop Central</p></footer>
+</body>
+</html>
